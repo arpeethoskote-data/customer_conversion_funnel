@@ -1,0 +1,28 @@
+Dashboard Components:
+
+1) Funnel Chart
+   - Steps: Signup → Verify → Activate → Purchase
+   - Use count of users at each step
+
+2) KPI Tiles
+   - Signup → Verify %
+   - Verify → Activate %
+   - Activate → Purchase %
+   - Total Conversation %
+
+3) Drop-off Heatmap
+   - Rows: Funnel step
+   - Columns: Drop count
+
+4) Time to Convert Boxplot
+   - Shows distribution of time differences
+
+Recommended Colors:
+- Green for successful steps
+- Red/orange for drop-offs
+
+Suggested Layout:
+- Top: KPIs
+- Left: Funnel
+- Right: Drop-off heatmap
+- Bottom: Time-to-convert chart
